@@ -1,4 +1,4 @@
-<!-- SPDX-License-Identifier: Apache-2.0 -->
+<!-- SPDX-License-Identifier: CC-BY-4.0 -->
 
 # Proof Protocol License
 
@@ -6,7 +6,7 @@ The canonical license for all Proof Protocol and Proof Controller repositories.
 
 | File | What it is |
 |---|---|
-| [LICENSE.md](LICENSE.md) | **Proof Protocol License 1.0**, the governing license |
+| [LICENSE.md](LICENSE.md) | **Proof Protocol License 1.1**, the governing license |
 | [LICENSE-APACHE-2.0.md](LICENSE-APACHE-2.0.md) | Apache License 2.0, full text |
 | [ETHICS.md](ETHICS.md) | Proof Economy Code of Ethics, enforced by LICENSE.md Part C8 |
 | [NOTICE.md](NOTICE.md) | Original inventor attribution |
@@ -15,7 +15,7 @@ The canonical license for all Proof Protocol and Proof Controller repositories.
 
 | Material | License | SPDX |
 |---|---|---|
-| Specifications, schemas, test vectors (all versions, past and present) | Apache License 2.0 + patent commitment (LICENSE.md Part A) | `Apache-2.0` |
+| Specifications, schemas, test vectors | CC BY 4.0 from each Specification's first CC BY 4.0 release; earlier releases Apache License 2.0 (LICENSE.md Part A6). Patent terms in Part A2 | `CC-BY-4.0` (earlier releases `Apache-2.0`) |
 | Software, free tier and commercial edition | Proprietary (LICENSE.md Part B) | `LicenseRef-ProofProtocol-Proprietary` |
 | Proofs, Ledger, Marks | LICENSE.md Part C | n/a |
 
